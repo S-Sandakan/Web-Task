@@ -1,0 +1,15 @@
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\bin\Debug\net8.0\SalesOrderApp.Application.deps.json
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\bin\Debug\net8.0\SalesOrderApp.Application.dll
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\bin\Debug\net8.0\SalesOrderApp.Application.pdb
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\bin\Debug\net8.0\SalesOrderApp.Domain.dll
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\bin\Debug\net8.0\SalesOrderApp.Domain.pdb
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.csproj.AssemblyReference.cache
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.AssemblyInfoInputs.cache
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.AssemblyInfo.cs
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.csproj.CoreCompileInputs.cache
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrd.F5DF71EE.Up2Date
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.dll
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\refint\SalesOrderApp.Application.dll
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.pdb
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\ref\SalesOrderApp.Application.dll

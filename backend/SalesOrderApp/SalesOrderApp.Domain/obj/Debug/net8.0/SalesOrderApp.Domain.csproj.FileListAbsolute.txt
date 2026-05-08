@@ -1,0 +1,11 @@
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Domain\bin\Debug\net8.0\SalesOrderApp.Domain.deps.json
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Domain\bin\Debug\net8.0\SalesOrderApp.Domain.dll
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Domain\bin\Debug\net8.0\SalesOrderApp.Domain.pdb
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net8.0\SalesOrderApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net8.0\SalesOrderApp.Domain.AssemblyInfoInputs.cache
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net8.0\SalesOrderApp.Domain.AssemblyInfo.cs
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net8.0\SalesOrderApp.Domain.csproj.CoreCompileInputs.cache
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net8.0\SalesOrderApp.Domain.dll
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net8.0\refint\SalesOrderApp.Domain.dll
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net8.0\SalesOrderApp.Domain.pdb
+E:\Github\Web-Task\backend\SalesOrderApp\SalesOrderApp.Domain\obj\Debug\net8.0\ref\SalesOrderApp.Domain.dll
